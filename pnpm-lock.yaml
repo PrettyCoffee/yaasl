@@ -33,8 +33,8 @@ importers:
         specifier: 9.1.7
         version: 9.1.7
       npm-check-updates:
-        specifier: 21.0.3
-        version: 21.0.3
+        specifier: 23.1.0
+        version: 23.1.0
       npm-run-all2:
         specifier: 8.0.4
         version: 8.0.4
@@ -1918,9 +1918,9 @@ packages:
     resolution: {integrity: sha512-9UZCFRHQdNrfTpGg8+1INIg93B6zE0aXMVFkw1WFwvO4SlZywU6aLg5Of0Ap/PgcbSw4LNxvMWXMeugwMCX0AA==}
     engines: {node: '>=8'}
 
-  npm-check-updates@21.0.3:
-    resolution: {integrity: sha512-8y0fqtxdo5JhwzxcS9rZd969tvPbSZ3MzQoG5Fj8eqL42t1Jsg5tjZCz8CYuXLE8LNbbyV+1xxR/f/T4AdPmdg==}
-    engines: {node: ^20.19.0 || ^22.12.0 || >=24.0.0, npm: '>=10.0.0'}
+  npm-check-updates@23.1.0:
+    resolution: {integrity: sha512-u6Odx/JDpDXNqXp5pPsVN0RhuWkNrBe4Sz26J7yWJcEadopKhQgcB+bFq2PK35iJY6vc6h1PbnXmnwfiOFQl/w==}
+    engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0, npm: '>=10.0.0'}
     hasBin: true
 
   npm-normalize-package-bin@4.0.0:
@@ -4174,7 +4174,7 @@ snapshots:
 
   normalize-url@4.5.1: {}
 
-  npm-check-updates@21.0.3: {}
+  npm-check-updates@23.1.0: {}
 
   npm-normalize-package-bin@4.0.0: {}
 
